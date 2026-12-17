@@ -22,9 +22,11 @@ For other shafts, start with a round bore or pick a motor preset and adjust it t
 
 ## Build a timing pulley
 
-![Light mode showing a 20-tooth 2GT timing pulley with a front hub and guide flanges on both sides](images/timing-pulley.png)
+![Light mode showing a 20-tooth 1.5GT timing pulley with a front hub and guide flanges on both sides](images/timing-pulley.png)
 
-[Open this 20-tooth 2GT pulley](https://homeserver.tail6d744e.ts.net:10000/?belt=2&z=20&width=7&flange=1&hub=1&hubD=10&hubL=5). It has a 7 mm toothed width, two 1 mm flanges and a 5 mm front hub extension. The editor also supports 3GT belts. Set the toothed width to allow side clearance for the belt.
+[Open this 20-tooth 1.5GT pulley](undefined/?belt=1.5&z=20&width=7&flange=1&hub=1&hubD=10&hubL=6). It has a 7 mm toothed width, two 1 mm flanges and a 6 mm front hub extension. The overall length is 15 mm.
+
+Choose the profile that matches the pitch of your belt. You can also start with [2GT (2 mm)](undefined/?belt=2&z=20&width=7&flange=1&hub=1&hubD=10&hubL=5) or [3GT (3 mm)](undefined/?belt=3&z=20&width=10&flange=1&hub=1). Leave a little side clearance when setting the toothed width.
 
 The GT grooves approximate nominal belt geometry. Check the supplier’s drawing and test the fit with your belt before making a batch.
 
