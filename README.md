@@ -12,6 +12,14 @@ The pair above gives a **1.8:1 reduction** with the shafts **64.663 mm apart**. 
 
 Press **Play** to see the gears turn together. Download either part on its own or export both solids in their starting positions. The pair STEP leaves the assembly constraints up to you.
 
+## Straight bevel gears · Development preview
+
+![A 20-tooth straight bevel pinion in orange driving a blue 32-tooth gear on a perpendicular shaft](images/bevel-pair.png)
+
+I’m testing straight bevel gears for shafts that meet at **90°**. This 20/32 pair gives a **1.6:1 reduction**. The two pitch cones share an apex, with angles of 32° and 58°. The editor calculates both angles from the tooth counts. For a single gear, enter the mating tooth count to define its cone.
+
+The preview supports back hubs and separate or combined STEP downloads. The models have flat end faces and sharp root transitions. I’m using them for assembly layout and prototyping. This feature is still in development and isn’t on the live site yet.
+
 ## Fit the part to a shaft
 
 ![Helical gear with an integral front hub, a D-shaped bore and two small relief holes at the ends of the flat](images/shaft-fit.png)
